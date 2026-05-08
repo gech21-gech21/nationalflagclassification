@@ -29,7 +29,7 @@ nationalflag/
 - **Output**: 195 classes (national flags)
 
 ## Training Configuration
-- **Epochs**: 50
+- **Epochs**: 10
 - **Batch Size**: 32
 - **Optimizer**: Adam
 - **Learning Rate**: 0.001
